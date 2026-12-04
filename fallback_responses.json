@@ -1,0 +1,94 @@
+{
+  "en-IN": {
+    "language_code": "en-IN",
+    "fallback_message": "Calm down and explain your problem again."
+  },
+  "hi-IN": {
+    "language_code": "hi-IN",
+    "fallback_message": "शांत हो जाएं और अपनी समस्या फिर से समझाएं।"
+  },
+  "kn-IN": {
+    "language_code": "kn-IN",
+    "fallback_message": "ಶಾಂತವಾಗಿರಿ ಮತ್ತು ನಿಮ್ಮ ಸಮಸ್ಯೆಯನ್ನು ಮತ್ತೊಮ್ಮೆ ವಿವರಿಸಿ."
+  },
+  "te-IN": {
+    "language_code": "te-IN",
+    "fallback_message": "ప్రశాంతంగా ఉండండి మరియు మీ సమస్యను మళ్లీ వివరించండి."
+  },
+  "bn-IN": {
+    "language_code": "bn-IN",
+    "fallback_message": "শান্ত হোন এবং আপনার সমস্যাটি আবার বুঝিয়ে বলুন।"
+  },
+  "gu-IN": {
+    "language_code": "gu-IN",
+    "fallback_message": "શાંત થાઓ અને તમારી સમસ્યા ફરીથી સમજાવો."
+  },
+  "ta-IN": {
+    "language_code": "ta-IN",
+    "fallback_message": "அமைதியாக இருங்கள், உங்கள் பிரச்சினையை மீண்டும் விளக்குங்கள்."
+  },
+  "ml-IN": {
+    "language_code": "ml-IN",
+    "fallback_message": "ശാന്തമാകൂ, നിങ്ങളുടെ പ്രശ്നം വീണ്ടും വിശദീകരിക്കൂ."
+  },
+  "bgc-IN": {
+    "language_code": "bgc-IN",
+    "fallback_message": "शांत हो जा अर अपणी समस्या फेर ते समझा।"
+  },
+  "bho-IN": {
+    "language_code": "bho-IN",
+    "fallback_message": "शांत हो जाईं आ आपन समस्या फेर से समझाईं।"
+  },
+  "mr-IN": {
+    "language_code": "mr-IN",
+    "fallback_message": "शांत व्हा आणि तुमची समस्या पुन्हा समजावून सांगा."
+  },
+  "pa-IN": {
+    "language_code": "pa-IN",
+    "fallback_message": "ਸ਼ਾਂਤ ਹੋ ਜਾਓ ਅਤੇ ਆਪਣੀ ਸਮੱਸਿਆ ਦੁਬਾਰਾ ਸਮਝਾਓ।"
+  },
+  "or-IN": {
+    "language_code": "or-IN",
+    "fallback_message": "ଶାନ୍ତ ହୁଅନ୍ତୁ ଏବଂ ଆପଣଙ୍କର ସମସ୍ୟା ପୁଣିଥରେ ବୁଝାନ୍ତୁ।"
+  },
+  "as-IN": {
+    "language_code": "as-IN",
+    "fallback_message": "শান্ত হওক আৰু আপোনাৰ সমস্যাটো আকৌ বুজাই দিয়ক।"
+  },
+  "ur-IN": {
+    "language_code": "ur-IN",
+    "fallback_message": "پرسکون ہو جائیں اور اپنا مسئلہ دوبارہ بیان کریں۔"
+  },
+  "raj-IN": {
+    "language_code": "raj-IN",
+    "fallback_message": "शांत हो जाओ अर आपरी समस्या पाछी समझाओ।"
+  },
+  "kok-IN": {
+    "language_code": "kok-IN",
+    "fallback_message": "शांत रावात आनी तुमची समस्या परत समजावन सांगात."
+  },
+  "ne-IN": {
+    "language_code": "ne-IN",
+    "fallback_message": "शान्त हुनुहोस् र आफ्नो समस्या फेरि बुझाउनुहोस्।"
+  },
+  "sd-IN": {
+    "language_code": "sd-IN",
+    "fallback_message": "پرسڪون ٿيو ۽ پنهنجو مسئلو ٻيهر سمجهايو."
+  },
+  "ks-IN": {
+    "language_code": "ks-IN",
+    "fallback_message": "شانت روزِو تہٕ پنُن مسئلہٕ بیٚیہِ سمجٲوِو۔"
+  },
+  "doi-IN": {
+    "language_code": "doi-IN",
+    "fallback_message": "शांत होई जाओ ते अपनी समस्या परतियै समझाओ।"
+  },
+  "mni-IN": {
+    "language_code": "mni-IN",
+    "fallback_message": "ইংথনা লৈয়ু অমসুং নহাক্কী সমস্যা অদু অমুক হন্না শন্দোক্না তাকপীয়ু।"
+  },
+  "sat-IN": {
+    "language_code": "sat-IN",
+    "fallback_message": "ᱛᱷᱤᱨ ᱛᱟᱦᱮᱸᱱ ᱢᱮ ᱟᱨ ᱟᱢᱟᱜ ᱮᱴᱠᱮᱴᱚᱬᱮ ᱫᱚᱦᱲᱟ ᱛᱮ ᱵᱩᱡᱷᱟᱹᱣ ᱢᱮ᱾"
+  }
+}
